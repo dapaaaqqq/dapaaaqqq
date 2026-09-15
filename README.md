@@ -3,11 +3,11 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=dapaaaqqq&label=Profile%20views&color=0e75b6&style=flat" alt="dapaaaqqq" /> </p>
 
-- 🌱 I’m currently learning **C++, Python, Frontend Development**
+- 🌱 I’m currently learning:  **C++, Python, Frontend Development**
 
-- 📫 How to reach me **depe3602@gmail.com**
+- 📫 Reach me at: **depe3602@gmail.com**
 
-- ⚡ Fun fact **I think that I'm trash, so I need to improve anything in my life.**
+- ⚡ Fun fact: **I think that I'm trash, so I need to improve anything in my life.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
